@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "John",
+    "age": 30,
+    "city": "New York",
+    "isMarried": true,
+    "hobbies": [
+      "Sports",
+      "Cooking"
+    ],
+    "address": {
+      "street": "123 Main St",
+      "city": "New York",
+      "state": "NY"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Jane",
+    "age": 25,
+    "city": "Los Angeles",
+    "isMarried": false,
+    "hobbies": [
+      "Reading",
+      "Traveling"
+    ],
+    "address": {
+      "street": "456 Elm St",
+      "city": "Los Angeles",
+      "state": "CA"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Bob",
+    "age": 40,
+    "city": "Chicago",
+    "isMarried": true,
+    "hobbies": [
+      "Gaming",
+      "Cooking"
+    ],
+    "address": {
+      "street": "789 Oak St",
+      "city": "Chicago",
+      "state": "IL"
+    }
+  }
+]

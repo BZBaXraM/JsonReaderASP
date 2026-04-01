@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Entities\Entities.csproj" />
+  <Project Path="Json.API/Json.API.csproj" />
+  <Project Path="JsonConsoleApp/JsonConsoleApp.csproj" />
+</Solution>
